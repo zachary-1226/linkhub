@@ -1,0 +1,7 @@
+Django>=3.2,<4.0
+graphene-django>=2.0
+django-graphql-jwt>=0.3
+sqlparse>=0.4.2
+graphene>=2.1.8
+graphql-core>=2.3.2
+graphql-relay>=2.0.1
